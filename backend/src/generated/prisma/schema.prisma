@@ -1,0 +1,30 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  SUPER_ADMIN
+  AGENCY_POC
+  MEDICAL_REVIEWER
+  BRAND_REVIEWER
+  DOCTOR_REVIEWER
+  DOCTOR_CREATOR
+  APPROVER
+  PUBLISHER
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  name      String
+  email     String   @unique
+  password  String
+  role      Role
+  status    Boolean  @default(true)
+  createdAt DateTime @default(now())
+}
