@@ -1,0 +1,7 @@
+{
+  "/super_admin/dashboard/page": "app/super_admin/dashboard/page.js",
+  "/approver/dashboard/page": "app/approver/dashboard/page.js",
+  "/login/page": "app/login/page.js",
+  "/super_admin/add-user/page": "app/super_admin/add-user/page.js",
+  "/super_admin/users/page": "app/super_admin/users/page.js"
+}
